@@ -13,10 +13,6 @@ pub type Workload {
   Workload(title: String, content: String, timer: TimerSubject)
 }
 
-pub type WorkResult {
-  WorkResult(title: String, result: Int)
-}
-
 pub type WorkerName =
   Name(factory_supervisor.Message(Workload, process.Subject(Message)))
 
